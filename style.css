@@ -1,0 +1,163 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    font-family: "Hanken Grotesk",sans-serif;
+    font-size: 1.125rem;
+    margin:0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: hsl(221, 100%, 96%);
+}
+main{
+    max-width: 740px;
+    display: flex;
+    width: 100%;
+    background-color: white;
+    margin:1em;
+}
+main,.result,.summary{
+border-radius: 2em;
+}
+.result,.summary{
+    width: 50%;
+    padding: 2.5rem;
+}
+.result{
+    text-align: center;
+    background-image: linear-gradient(hsl(252, 100%, 67%),hsl(241, 81%, 54%));
+    border-radius: 2em;
+    color:hsl(0, 0%, 100%);
+}
+.result h1{
+    font-size: 1.25em;
+    color:#cdc2ff;
+    font-weight: 600;
+    margin-bottom: 1.85em;
+}
+.result .score{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    margin-inline: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-image: linear-gradient(hsla(256, 72%, 46%, 1),hsla(241, 72%, 46%, 0));
+}
+.score h2{
+    font-size: 3.8em;
+    margin: 0;
+}
+.result h3{
+    font-size: 1.8em;
+    margin-bottom: 0;
+}
+.score p{
+    margin: 0;
+    color:#8174fd;
+    font-weight: 600;
+}
+.result .feedback{
+    max-width: 247px;
+    margin-inline:auto;
+    color:#b6b5ff;
+    font-weight: 500;
+    margin-bottom: 0.45em;
+}
+.summary{
+    background-color: white;
+}
+.summary h1{
+    font-size: 1.5rem;
+    color:hsl(224, 30%, 27%);
+    margin-bottom: 1.9rem;
+    margin-top: 0;
+}
+.summary .information{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 0.9em;
+    border-radius: 0.8rem;
+    align-items: center;
+}
+
+.reaction-tab,.memory-tab,.verbal-tab,.visual-tab{
+    display: flex;
+    align-items: center;
+}
+.reaction-tab{
+color:hsl(0, 100%, 67%);
+}
+.memory-tab{
+    color:hsl(39, 100%, 56%);
+}
+.verbal-tab{
+    color:hsl(166, 100%, 37%);
+}
+.visual-tab{
+    color:hsl(234, 85%, 45%);
+}
+.memory{
+    background-color: hsl(39, 100%, 56%,0.065);
+}
+.reaction{
+    background-color: hsla(0, 100%, 67%, 0.065);
+}
+.verbal{
+    background-color: hsl(166, 100%, 37%,0.065);
+}
+.visual{
+    background-color: hsl(234, 85%, 45%,0.065);
+}
+.information{
+    font-weight: 500;
+    margin-top:1em;
+}
+.marks span{
+    color:black;
+    opacity: 0.35;
+    font-weight: 600;
+}
+button{
+    width: 95%;
+    border:none;
+    padding: 1em;
+    font-size: inherit;
+    margin-top: 2.8rem;
+    background-color: hsl(224, 30%, 27%);
+    color:white;
+    font-weight: 500s;
+    border-radius: 30px;
+}
+button:hover,button:active{
+    cursor: pointer;
+    background-image: linear-gradient(hsl(252, 100%, 67%),hsl(241, 81%, 54%));
+}
+@media(width<600px){
+    body{
+        font-size: 15px;
+    }
+    main{
+        max-width: 375px;
+        flex-direction: column;
+    }
+    .result,.summary{
+    width: 100%;
+    padding: 2.5rem;
+    }
+    .result{
+    border-top-left-radius: unset;
+    border-top-right-radius: unset;
+    }
+
+    .result .score{
+    width: 140px;
+    height: 140px;
+    }
+
+}
